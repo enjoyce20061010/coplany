@@ -239,7 +239,7 @@
                 return steps.slice(0, 10); // 限制最多 10 個步驟
             }
             async function callGeminiAPI(prompt, isJson = false, imageData = null, retries = 3, delay = 1000) {
-                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${window.apiKey}`;
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${window.apiKey}`;
                 
                 const contents = [{ parts: [] }];
                 

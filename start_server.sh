@@ -10,7 +10,7 @@ echo "版本: 1.0 | 日期: 2025年9月23日"
 echo ""
 
 # 設置變數
-PROJECT_DIR="/Users/jianjunneng/0923TEST/copalny"
+PROJECT_DIR="/Users/jianjunneng/0928test/copalny"
 PORT=8000
 LOG_FILE="$PROJECT_DIR/server.log"
 
